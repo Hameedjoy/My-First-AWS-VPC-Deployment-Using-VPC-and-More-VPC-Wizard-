@@ -23,12 +23,12 @@ Availability Zones | 1
 
 Subnet Configuration
 ```
-###Public Subnet
+Public Subnet
 
 Availability Zone: eu-north-1c
 IPv4 CIDR: 10.0.4.0/24
 
-###Private Subnet
+Private Subnet
 
 IPv4 CIDR: 10.0.128.0/22
 ```
