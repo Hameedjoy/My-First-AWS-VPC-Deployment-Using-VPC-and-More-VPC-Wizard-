@@ -1,15 +1,13 @@
-Hands-on AWS VPC deployment using the VPC and more (VPC wizard), configure public and private subnets, NAT Gateway, Internet Gateway, and S3 Gateway Endpoint.
-
 This project documents my first practical experience creating and deploying a Virtual Private Cloud (VPC) on Amazon Web Services (AWS) using the VPC and more.
 The purpose of this project was to understand how AWS networking infrastructure is provisioned and how different networking components work together to provide connectivity, isolation, and communication within a cloud environment.
 
-##Objectives
+Objectives
 ```
-I Understand how to create an AWS VPC, configure IPv4 CIDR blocks, create public and private subnets, understand the purpose of an Internet Gateway, configure a NAT Gateway for private subnet internet access, understand the use of an S3 Gateway Endpoint, enable DNS resolution and DNS hostnames and I understand AWS Availability Zones and network infrastructure.
+To Understand how to create an AWS VPC, configure IPv4 CIDR blocks, create public and private subnets, understand the purpose of an Internet Gateway, configure a NAT Gateway for private subnet internet access, understand the use of an S3 Gateway Endpoint, enable DNS resolution and DNS hostnames and I understand AWS Availability Zones and network infrastructure.
 ```
-##VPC Configuration
+VPC Configuration
 ```
-###Configuration   |       ###Details
+Configuration   |       Details
 VPC Name        |    My First VPC
 Creation Method |    VPC and more
 IPv4 CIDR Block |    10.0.0.0/16
@@ -23,7 +21,7 @@ VPC Encryption Control | None
 Availability Zones | 1
 ```
 
-##Subnet Configuration
+Subnet Configuration
 ```
 ###Public Subnet
 
@@ -34,21 +32,21 @@ IPv4 CIDR: 10.0.4.0/24
 
 IPv4 CIDR: 10.0.128.0/22
 ```
-##Additional Networking Components
+Additional Networking Components
 ```
 ###Elastic IP Address
 
 Allocated an Elastic IP address from Amazon's pool of IPv4 addresses before creating the VPC.
 ```
-###NAT Gateway
+NAT Gateway
 ```
 Selected the Regional Zone NAT Gateway option to provide outbound internet connectivity for resources in the private subnet.
 ```
-###S3 Gateway Endpoint
+S3 Gateway Endpoint
 ```
 Selected an S3 Gateway Endpoint to enable private connectivity between resources in the VPC and Amazon S3.
 ```
-###Internet Gateway
+Internet Gateway
 ```
 Provisioned as part of the VPC and more configuration to support internet connectivity for the public subnet.
 ```
