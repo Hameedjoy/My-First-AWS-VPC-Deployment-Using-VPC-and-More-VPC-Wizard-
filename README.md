@@ -1,7 +1,8 @@
 This project documents my first practical experience creating and deploying a Virtual Private Cloud (VPC) on Amazon Web Services (AWS) using the VPC and more.
 The purpose of this project was to understand how AWS networking infrastructure is provisioned and how different networking components work together to provide connectivity, isolation, and communication within a cloud environment.
 
-#Objectives
+
+Objectives
 
 To Understand how to create an AWS VPC, configure IPv4 CIDR blocks, create public and private subnets, understand the purpose of an Internet Gateway, configure a NAT Gateway for private subnet internet access, understand the use of an S3 Gateway Endpoint, enable DNS resolution and DNS hostnames and I understand AWS Availability Zones and network infrastructure.
 
