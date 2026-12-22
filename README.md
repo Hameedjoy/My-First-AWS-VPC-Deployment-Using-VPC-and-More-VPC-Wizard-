@@ -5,10 +5,10 @@ Objectives
 ```
 To Understand how to create an AWS VPC, configure IPv4 CIDR blocks, create public and private subnets, understand the purpose of an Internet Gateway, configure a NAT Gateway for private subnet internet access, understand the use of an S3 Gateway Endpoint, enable DNS resolution and DNS hostnames and I understand AWS Availability Zones and network infrastructure.
 ```
-          VPC Configuration
+```
+ VPC Configuration
 
 Configuration   |       Details
-```
 VPC Name        |    My First VPC
 Creation Method |    VPC and more
 IPv4 CIDR Block |    10.0.0.0/16
