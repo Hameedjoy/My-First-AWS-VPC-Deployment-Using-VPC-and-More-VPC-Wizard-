@@ -29,11 +29,11 @@ Public Subnet
 
 Availability Zone: eu-north-1c
 IPv4 CIDR: 10.0.4.0/24
-
-![My VPC Public Subnet](project%20images/My%20VPC%20Public%20Subnet.png)
+```
+![My VPC Public Subnet](project%20images/My%20VPC%20Public%20Subnet.jpg)
 
 Private Subnet
-
+```
 IPv4 CIDR: 10.0.128.0/22
 ```
 Additional Networking Components
