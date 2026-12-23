@@ -20,8 +20,9 @@ DNS Resolution  |    Enabled
 DNS Hostnames   |    Enabled
 VPC Encryption Control | None
 Availability Zones | 1
-
 ```
+![My VPC Details](./project%20Images/My%20VPC%20Details.jpg)
+
 
 Subnet Configuration
 ```
@@ -30,30 +31,40 @@ Public Subnet
 Availability Zone: eu-north-1c
 IPv4 CIDR: 10.0.4.0/24
 ```
-![My VPC Public Subnet](project%20images/My%20VPC%20Public%20Subnet.jpg)
+![My VPC Public Subnet](./project%20Images/My%20VPC%20Public%20Subnet.jpg)
 
 Private Subnet
 ```
 IPv4 CIDR: 10.0.128.0/22
 ```
+![My VPC Private Subnet](./project%20Images/My%20VPC%20Private%20Subnet.jpg)
 Additional Networking Components
 ```
 Elastic IP Address
 ```
 Allocated an Elastic IP address from Amazon's pool of IPv4 addresses before creating the VPC.
-```
+
+![My VPC Elastic IP](./project%20Images/My%20VPC%20Elastic%20IP.jpg)
+
+
 NAT Gateway
-```
+
 Selected the Regional Zone NAT Gateway option to provide outbound internet connectivity for resources in the private subnet.
-```
+
+![My VPC NAT Gateway](./project%20Images/My%20VPC%20NAT%20Gateway.jpg)
+
+
 S3 Gateway Endpoint
-```
+
 Selected an S3 Gateway Endpoint to enable private connectivity between resources in the VPC and Amazon S3.
-```
+
+
 Internet Gateway
-```
+
 Provisioned as part of the VPC and more configuration to support internet connectivity for the public subnet.
-```
+
+![My VPC Internet Gateway](./project%20Images/My%20VPC%20Internet%20gateway.jpg)
+
 
 I have practical exposure to:
 
@@ -62,8 +73,4 @@ I have practical exposure to:
 3. IPv4 addressing and CIDR notation.
 4. NAT Gateway and Internet Gateway functionality.
 5. VPC endpoints and private connectivity to AWS services.
-6. DNS configuration in AWS networking.
-
-Project Screenshots
-
-Screenshots documenting the deployment process and AWS configurations will be added below.
+6. DNS configuration in AWS networking
