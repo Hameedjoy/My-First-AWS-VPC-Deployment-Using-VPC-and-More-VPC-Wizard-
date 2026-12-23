@@ -20,6 +20,7 @@ DNS Resolution  |    Enabled
 DNS Hostnames   |    Enabled
 VPC Encryption Control | None
 Availability Zones | 1
+
 ```
 
 Subnet Configuration
@@ -28,6 +29,8 @@ Public Subnet
 
 Availability Zone: eu-north-1c
 IPv4 CIDR: 10.0.4.0/24
+
+![My VPC Public Subnet](Project%20Images/public-subnet.png)
 
 Private Subnet
 
