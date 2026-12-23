@@ -35,8 +35,8 @@ IPv4 CIDR: 10.0.128.0/22
 ```
 Additional Networking Components
 ```
-###Elastic IP Address
-
+Elastic IP Address
+```
 Allocated an Elastic IP address from Amazon's pool of IPv4 addresses before creating the VPC.
 ```
 NAT Gateway
