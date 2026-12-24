@@ -47,6 +47,8 @@ Additional Networking Components
 
 The public route table controls the traffic leaving the public subnet. It contains a route that directs internet-bound traffic to the Internet Gateway, allowing resources in the public subnet to communicate with the internet.
 
+![My VPC Public Routing Table](./project%20Images/My%20%VPC%20Public%20Routing%20Table.jpg)
+
 ### Private Route Table
 
 The private route table controls traffic from the private subnet. It uses a NAT Gateway as the route target for outbound internet connectivity, allowing private resources to access the internet without being directly exposed to incoming internet connect
